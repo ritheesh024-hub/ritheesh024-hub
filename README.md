@@ -102,15 +102,6 @@ A student-focused platform for organizing and tracking placement preparation.
 
 ---
 
-## 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ritheesh024-hub&show_icons=true&hide_border=true&theme=transparent" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ritheesh024-hub&hide_border=true&theme=transparent" height="165"/>
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always open to learning, building, and collaborating on interesting projects.
