@@ -8,51 +8,6 @@ Currently focused on **full-stack web development, Firebase, AI integration, and
 
 ---
 
-## 🚀 Projects I'm Building
-
-### 🍽️ Savora
-**Restaurant Ordering & Management Platform**
-
-A complete restaurant platform connecting customers, kitchen staff, cashiers, and administrators.
-
-- Online & QR ordering
-- Food customization & variants
-- Combo management
-- Kitchen & cashier operations
-- Admin dashboard
-- Order tracking
-- Analytics & reports
-- AI customer support
-
-**Tech:** Next.js • React • TypeScript • Tailwind CSS • Firebase • Gemini
-
----
-
-### 💪 Fitflow AI
-**AI Fitness & Wellness Companion**
-
-A smart platform that helps users organize workouts, schedules, daily tasks, and wellness activities.
-
-**Tech:** Next.js • TypeScript • Firebase • AI
-
----
-
-### 🎯 GRAS-X
-**Placement Preparation Tracker**
-
-A student-focused platform for organizing and tracking placement preparation.
-
-- Preparation goals
-- Skill tracking
-- Topic progress
-- Daily tasks
-- Progress monitoring
-- Placement-focused dashboard
-
-**Tech:** TypeScript • React • Firebase
-
----
-
 ## 🛠️ Tech Stack
 
 ### Frontend
@@ -89,16 +44,6 @@ A student-focused platform for organizing and tracking placement preparation.
 - UI/UX Design
 - Responsive Web Design
 - Deployment & Production
-
----
-
-## 📌 Featured Projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| 🍽️ **Savora** | Restaurant Ordering & Management Platform | Next.js • Firebase |
-| 💪 **Fitflow AI** | AI Fitness & Wellness Platform | Next.js • Firebase |
-| 🎯 **GRAS-X** | Placement Preparation Tracker | React • Firebase |
 
 ---
 
